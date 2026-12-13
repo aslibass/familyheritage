@@ -1425,8 +1425,25 @@ nav a { white-space: nowrap; }
   font-size: 0.95rem;
 }
 .t-toc a { color: var(--blue); }
-.t-chapter { margin-bottom: 3rem; scroll-margin-top: 80px; }
-.t-chapter h2 { font-size: 1.6rem; margin-bottom: 1.25rem; }
+.t-chapter {
+  margin-top: 4rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 80px;
+}
+.t-chapter h2 { font-size: clamp(1.9rem, 4vw, 2.4rem); margin-bottom: 1.5rem; color: var(--deep); }
+.t-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 2rem 0 0;
+  font-size: 0.9rem;
+  max-width: none;
+}
+.t-nav a { color: var(--blue); }
+.t-skip { font-size: 0.95rem; }
+.t-skip a { color: var(--blue); }
 .t-chapter p { max-width: none; font-size: 1.08rem; line-height: 1.85; }
 .t-note { font-style: italic; color: var(--muted); }
 .t-tracts { padding-left: 1.5rem; line-height: 1.9; }
