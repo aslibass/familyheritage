@@ -261,9 +261,20 @@ section.about {
   margin: auto;
   padding: 0 1.5rem;
   display: grid;
-  grid-template-columns: 2fr 3fr;
+  grid-template-columns: 3fr 2fr;
   gap: 4rem;
   align-items: center;
+}
+
+.about-figure {
+  margin: 0;
+}
+
+.about-figure figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--muted);
 }
 
 .about-photo {
