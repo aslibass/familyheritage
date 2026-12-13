@@ -18,6 +18,16 @@ const navObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
       navLinks.forEach(link => link.classList.remove('active'));
+      const chapterBar = document.getElementById('chapter-bar');
+      if (chapterBar) {
+        const heading = entry.target.querySelector('h2');
+        if (entry.target.id === 'top' || !heading) {
+          chapterBar.classList.remove('is-shown');
+        } else {
+          chapterBar.textContent = heading.textContent;
+          chapterBar.classList.add('is-shown');
+        }
+      }
       const activeLink = document.querySelector(`nav a[href="#${entry.target.id}"]`);
       if (activeLink) activeLink.classList.add('active');
     }
