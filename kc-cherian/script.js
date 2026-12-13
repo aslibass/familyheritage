@@ -85,3 +85,11 @@ document.querySelectorAll('.gallery-img').forEach(img => {
     document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); }, { once: true });
   });
 });
+
+// Back to top: appears once the reader has scrolled a long way
+const toTop = document.getElementById('to-top');
+if (toTop) {
+  const toggleTop = () => toTop.classList.toggle('is-shown', window.scrollY > 1400);
+  window.addEventListener('scroll', toggleTop, { passive: true });
+  toggleTop();
+}

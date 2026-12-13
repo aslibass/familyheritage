@@ -164,11 +164,12 @@ section.hero {
 
 .card-caption {
   font-family: 'Inter', sans-serif;
-  font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.4);
-  margin-top: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: rgba(255, 255, 255, 0.72);
+  margin: 1rem auto 0;
+  max-width: 30ch;
   text-align: center;
 }
 
@@ -212,10 +213,9 @@ section.hero {
 
 .hero-psalm cite {
   font-family: 'Inter', sans-serif;
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--blue);
+  font-size: 0.9rem;
+  letter-spacing: 0;
+  color: hsl(207, 90%, 78%);
   font-style: normal;
 }
 
@@ -1613,4 +1613,47 @@ footer a { color: inherit; }
   font-size: 0.9rem;
   line-height: 1.5;
   color: var(--muted);
+}
+
+/* Hero line saying what this site is */
+.hero-about {
+  max-width: 34ch;
+  margin: 1.25rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.82);
+}
+/* Invitation after the timeline */
+.timeline-invite {
+  text-align: center;
+  margin: 1rem auto 0;
+  max-width: none;
+}
+.timeline-invite a { color: var(--blue); font-weight: 500; }
+/* Back to top */
+.to-top {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: var(--deep);
+  color: #fff;
+  font-size: 1.25rem;
+  text-decoration: none;
+  border-radius: 50%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease;
+  z-index: 98;
+}
+.to-top.is-shown { opacity: 0.92; visibility: visible; }
+.to-top:hover { background: var(--blue); }
+@media print { .to-top { display: none; } }
+
+/* On phones the arrow sits below the text instead of over it */
+@media (max-width: 768px) {
+  .hero-text { padding-bottom: 5rem; }
 }
