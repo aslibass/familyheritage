@@ -22,7 +22,7 @@ const navObserver = new IntersectionObserver((entries) => {
       if (activeLink) activeLink.classList.add('active');
     }
   });
-}, { threshold: 0.4 });
+}, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
 
 sections.forEach(section => navObserver.observe(section));
 
