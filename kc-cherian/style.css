@@ -1362,3 +1362,79 @@ nav a { white-space: nowrap; }
     border-bottom: none;
   }
 }
+
+/* Full testimony page */
+.testimony-page .t-back {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.t-head {
+  background: var(--deep);
+  color: #fff;
+  padding: 5rem 1.5rem 4rem;
+  text-align: center;
+}
+.t-head h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  margin: 0 auto 1.25rem;
+}
+.t-byline {
+  margin: 0 auto 2rem;
+  color: hsl(210, 20%, 78%);
+  max-width: 48ch;
+}
+.t-psalm {
+  margin: 0 auto;
+  max-width: 60ch;
+  padding: 0;
+}
+.t-psalm p {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 300;
+  font-size: 1.2rem;
+  line-height: 1.7;
+  margin: 0 auto 0.75rem;
+}
+.t-psalm cite {
+  font-style: normal;
+  font-size: 0.85rem;
+  color: hsl(210, 20%, 70%);
+}
+.t-body {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+}
+.t-about {
+  background: var(--card);
+  border-left: 3px solid var(--blue);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 3rem;
+}
+.t-about p {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+.t-toc {
+  margin: 1rem 0 0;
+  padding-left: 1.25rem;
+  columns: 2;
+  column-gap: 2rem;
+  font-size: 0.95rem;
+}
+.t-toc a { color: var(--blue); }
+.t-chapter { margin-bottom: 3rem; scroll-margin-top: 80px; }
+.t-chapter h2 { font-size: 1.6rem; margin-bottom: 1.25rem; }
+.t-chapter p { max-width: none; font-size: 1.08rem; line-height: 1.85; }
+.t-note { font-style: italic; color: var(--muted); }
+.t-tracts { padding-left: 1.5rem; line-height: 1.9; }
+.t-colophon { margin-top: 2rem; font-size: 0.9rem; color: var(--muted); }
+.t-end { text-align: center; }
+.t-end a { color: var(--blue); }
+footer a { color: inherit; }
+@media (max-width: 600px) {
+  .t-toc { columns: 1; }
+  .t-head { padding: 3.5rem 1.25rem 3rem; }
+}
