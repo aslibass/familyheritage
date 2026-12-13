@@ -1592,3 +1592,25 @@ footer a { color: inherit; }
   font-size: 0.95rem;
   color: var(--muted);
 }
+
+/* About: a line of his own words beside the text */
+.about-quote {
+  margin: 0;
+  padding-left: 1.75rem;
+  border-left: 3px solid var(--blue);
+}
+.about-quote blockquote { margin: 0; padding: 0; }
+.about-quote blockquote p {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  line-height: 1.35;
+  color: var(--deep);
+  margin: 0 0 1rem;
+}
+.about-quote figcaption {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
